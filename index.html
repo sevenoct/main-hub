@@ -2,7 +2,7 @@
 <html lang="en"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Seven – Muhamad Hasan Ramdani | Projects &amp; Seven Music</title>
-<meta name="description" content="Main hub of Muhamad Hasan Ramdani: profile, final project proposal and projects in electrical engineering, PLC control, Android and iOS tweaks, plus Seven Music, an ad-free Windows music player.">
+<meta name="description" content="Main hub of Muhamad Hasan Ramdani: profile, final project proposal and projects in electrical engineering, PLC control, Android and iOS tweaks, plus Seven Music, a free, ad-free music player for Windows and Android.">
 <link rel="canonical" href="https://sevenboy.my.id/">
 <script type="application/ld+json">
 {
@@ -15,12 +15,25 @@
     },
     {
       "@type": "Person",
+      "@id": "https://sevenboy.my.id/#person",
       "name": "Muhamad Hasan Ramdani",
       "url": "https://sevenboy.my.id/",
       "sameAs": [
         "https://github.com/sevenoct",
         "https://profile.sevenboy.my.id/"
       ]
+    },
+    {
+      "@type": "SoftwareApplication",
+      "name": "Seven Music",
+      "url": "https://music.sevenboy.my.id/",
+      "applicationCategory": "MultimediaApplication",
+      "operatingSystem": "Windows 10, Windows 11, Android",
+      "description": "A free, ad-free music player for Windows and Android with synced lyrics, Spotify playlist import and local files.",
+      "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
+      "license": "https://www.gnu.org/licenses/gpl-3.0.html",
+      "author": { "@id": "https://sevenboy.my.id/#person" },
+      "sameAs": ["https://github.com/sevenoct/Seven-Music"]
     }
   ]
 }
@@ -210,7 +223,7 @@ dialog#auth::backdrop{background:rgba(0,0,0,.62);-webkit-backdrop-filter:blur(10
 <div>
 <div class="chips"><span class="chip">sevenboy.my.id</span><span class="chip">Electrical Engineering · Politeknik Caltex Riau</span></div>
 <h1>Muhamad Hasan Ramdani</h1>
-<p class="lead">Electrical engineering student at Politeknik Caltex Riau, building PLC control systems, Android apps and iOS tweaks. I also build Windows software: my latest project is Seven Music, an ad-free music player with Spotify playlist import, local files and aesthetic synced lyrics. This is the main hub: everything I make lives one tap away.</p>
+<p class="lead">Electrical engineering student at Politeknik Caltex Riau, building PLC control systems, Android apps and iOS tweaks. I also build Windows and Android software: my latest project is Seven Music, a free ad-free music player for Windows and Android with Spotify playlist import, local files and aesthetic synced lyrics. This is the main hub: everything I make lives one tap away.</p>
 <div class="btns"><a class="btn pri" href="https://profile.sevenboy.my.id/">Open my profile</a><a class="btn gh" href="https://proposal.sevenboy.my.id/">Final project proposal</a><a class="btn gh hb" href="https://music.sevenboy.my.id/"><img src="seven-music-logo.png" alt="" width="22" height="22">Seven Music</a></div>
 </div></section>
 
@@ -225,7 +238,7 @@ dialog#auth::backdrop{background:rgba(0,0,0,.62);-webkit-backdrop-filter:blur(10
 <section id="projects"><p class="k">Projects</p><h2>What I'm working on</h2>
 <div class="proj">
 <article class="card glass rv"><span class="st">Proposal · 2026</span><h3>PLC star-delta &amp; dynamic braking</h3><p>Final project: PLC-controlled starting and DC-injection braking for a 3-phase induction motor.</p><div class="tags"><span>PLC</span><span>Motor control</span><span>Schneider M221</span></div><a href="https://proposal.sevenboy.my.id/" style="margin-top:8px;font-weight:700;color:#fff">View project →</a></article>
-<article class="card glass rv"><span class="st">Windows app · Released</span><div class="mini"><img src="seven-music-logo.png" alt="" width="34" height="34"><h3 style="margin:0">Seven Music</h3></div><p>An ad-free music player for Windows with synced lyrics, Spotify playlist import and your local files.</p><div class="tags"><span>Windows</span><span>Rust</span><span>Lyrics</span></div><a href="https://music.sevenboy.my.id/" style="margin-top:8px;font-weight:700;color:#fff">See details &amp; download →</a><a href="https://github.com/sevenoct/Seven-Music" rel="noopener" style="margin-top:6px;font-weight:700;color:#fff;opacity:.75">Source code on GitHub →</a></article>
+<article class="card glass rv"><span class="st">Windows &amp; Android app · Released</span><div class="mini"><img src="seven-music-logo.png" alt="" width="34" height="34"><h3 style="margin:0">Seven Music</h3></div><p>An ad-free music player for Windows and Android with synced lyrics, Spotify playlist import and your local files.</p><div class="tags"><span>Windows</span><span>Rust</span><span>Lyrics</span></div><a href="https://music.sevenboy.my.id/" style="margin-top:8px;font-weight:700;color:#fff">Seven Music website: features, FAQ &amp; download →</a><a href="https://github.com/sevenoct/Seven-Music" rel="noopener" style="margin-top:6px;font-weight:700;color:#fff;opacity:.75">Source code on GitHub →</a></article>
 <article class="card glass rv"><span class="st">In progress</span><h3>Android photo editor</h3><p>A photo editing app, adding an OCR (text recognition) tool.</p><div class="tags"><span>Android</span><span>OCR</span></div></article>
 <article class="card glass rv"><span class="st">Tweak mod</span><h3>LiquidAss27 lock screen mod</h3><p>Modified the iOS jailbreak tweak so the Lock Screen date sits above a tall clock.</p><div class="tags"><span>iOS</span><span>Jailbreak</span></div></article>
 <article class="card glass rv"><span class="st">Tweak mod</span><h3>Liquid glass search pill</h3><p>Turning the SearchDots home screen search pill into liquid glass, with a Spotlight-style bar at the bottom.</p><div class="tags"><span>iOS 15</span><span>Liquid glass</span></div></article>
@@ -233,15 +246,15 @@ dialog#auth::backdrop{background:rgba(0,0,0,.62);-webkit-backdrop-filter:blur(10
 <article class="card glass rv"><span class="st">Translation</span><h3>BoostiPhone6s (English)</h3><p>Fully translating the BoostiPhone6s tweak package to English.</p><div class="tags"><span>iOS tweak</span><span>Localisation</span></div></article>
 </div></section>
 
-<section id="seven-music"><p class="k">Windows app</p><h2>Seven Music</h2>
+<section id="seven-music"><p class="k">Windows &amp; Android app</p><h2>Seven Music</h2>
 <div class="sm glass rv">
 <div class="sm-top">
 <span class="sm-logo"><img src="seven-music-logo.png" alt="Seven Music logo" width="256" height="256"></span>
 <div>
-<p class="st" style="display:inline-block;font-size:.8125rem;font-weight:700;padding:.15rem .7rem;border-radius:999px;background:rgba(255,255,255,.1);color:#fff">Free · Windows 10 / 11</p>
-<h3>Music for Windows, without the noise.</h3>
-<p>Seven Music is a fast, ad-free music player I built for Windows. Bring your playlists over from Spotify, mix them with the songs on your PC, and enjoy lyrics that move with the music, all in a calm black-glass interface made for long listening sessions.</p>
-<div class="sm-dl"><a class="btn pri dl" href="https://music.sevenboy.my.id/"><img src="seven-music-logo.png" alt="" width="38" height="38"><span><small>Download from Official Website</small>Seven Music</span></a><span class="sm-meta">ZIP · 18 MB · 64-bit · extract and run Seven.exe</span></div>
+<p class="st" style="display:inline-block;font-size:.8125rem;font-weight:700;padding:.15rem .7rem;border-radius:999px;background:rgba(255,255,255,.1);color:#fff">Free · Windows 10 / 11 · Android</p>
+<h3>Music for Windows and Android, without the noise.</h3>
+<p>Seven Music is a fast, ad-free music player I built for Windows and Android. Bring your playlists over from Spotify, mix them with the songs on your PC, and enjoy lyrics that move with the music, all in a calm black-glass interface made for long listening sessions.</p>
+<div class="sm-dl"><a class="btn pri dl" href="https://music.sevenboy.my.id/"><img src="seven-music-logo.png" alt="" width="38" height="38"><span><small>Download from Official Website</small>Seven Music</span></a><span class="sm-meta">ZIP · 18 MB · 64-bit · extract and run Seven.exe</span><span class="sm-meta"><a href="https://sevenboy.my.id/downloads/Seven-Music-Android.zip" rel="noopener" style="text-decoration:underline">Android (ZIP)</a> · <a href="https://music.sevenboy.my.id/faq.html" style="text-decoration:underline">Seven Music FAQ</a> · <a href="https://music.sevenboy.my.id/changelog.html" style="text-decoration:underline">Changelog</a></span></div>
 </div></div>
 <div class="sm-feats"><div><b>No ads, ever</b><p>Just your music. No audio ads, no banners, no interruptions, and no account needed to start listening.</p></div><div><b>Bring your Spotify playlists</b><p>Sign in to move your Liked Songs and playlists across, or paste any public playlist link. Seven finds each track and builds the playlist for you.</p></div><div><b>Your local files too</b><p>Play music saved on your PC next to streamed songs. Search them all from one library.</p></div><div><b>Aesthetic synced lyrics</b><p>Full-screen lyrics that follow the song word by word, with several looks: bold Apple Music style, glass, calm minimal and more, all over a colour backdrop taken from the cover art.</p></div><div><b>Black glass interface</b><p>A deep OLED-black design with liquid glass surfaces, a floating navigation bar and a floating pill player. Smooth motion throughout.</p></div><div><b>Crossfade &amp; Automix</b><p>Songs blend into each other instead of stopping mid-way, and Automix keeps the queue going when your list runs out.</p></div><div><b>Equalizer &amp; normalization</b><p>Shape the sound from deep bass to treble, with volume normalization so loud songs don't crackle and a logarithmic volume curve.</p></div><div><b>Listen together</b><p>Start a party, copy the invite link and let friends add songs to the same queue. Only the host controls playback.</p></div><div><b>Skip the extras</b><p>Skip talking, skits and sponsor breaks in music videos, play songs instead of music videos, and hide AI-made songs.</p></div><div><b>Discord presence</b><p>Show what you're playing on Discord, with a card you can customise and optional audio-quality info.</p></div><div><b>Mini player &amp; sleep timer</b><p>Shrink to a mini player with Ctrl+M, or set a sleep timer and fall asleep to your playlist. Power-saver mode turns off background blur on weaker PCs.</p></div><div><b>Queue &amp; playlists</b><p>Play next, reorder the queue, create private playlists, hide ones you don't need from the sidebar, and like songs to sync them to your library.</p></div></div>
 <div><h3 style="font-size:1.1rem">Get started in three steps</h3><div class="sm-steps" style="margin-top:14px">
@@ -279,7 +292,7 @@ Spotify playlist
 <p class="lead">For my CV, background and contact details, head to my profile.</p>
 <div class="btns"><a class="btn pri" href="https://profile.sevenboy.my.id/">Go to profile</a></div></section>
 </main>
-<footer><a href="https://music.sevenboy.my.id/">Seven Music</a><a href="https://github.com/sevenoct/Seven-Music" rel="noopener">Seven Music on GitHub</a><a href="https://profile.sevenboy.my.id/">Profile</a><a href="https://proposal.sevenboy.my.id/">Proposal</a><p style="margin-top:14px">© 2026 Muhamad Hasan Ramdani · sevenboy.my.id</p></footer>
+<footer><a href="https://music.sevenboy.my.id/">Seven Music</a><a href="https://music.sevenboy.my.id/faq.html">Seven Music FAQ</a><a href="https://music.sevenboy.my.id/changelog.html">Seven Music changelog</a><a href="https://github.com/sevenoct/Seven-Music" rel="noopener">Seven Music on GitHub</a><a href="https://profile.sevenboy.my.id/">Profile</a><a href="https://proposal.sevenboy.my.id/">Proposal</a><p style="margin-top:14px">© 2026 Muhamad Hasan Ramdani · sevenboy.my.id</p></footer>
 <dialog id="auth" aria-labelledby="auth-title"><div class="auth-card glass">
 <button class="auth-x" type="button" aria-label="Close" data-auth-close>&times;</button>
 <div class="auth-tabs" role="tablist"><button type="button" role="tab" data-mode="login" aria-selected="true">Login</button><button type="button" role="tab" data-mode="register" aria-selected="false">Register</button></div>
